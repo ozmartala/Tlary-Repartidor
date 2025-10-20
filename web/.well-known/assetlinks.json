@@ -1,0 +1,14 @@
+[
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.tlary.tlary",
+            "sha256_cert_fingerprints": [
+                "d7:5e:93:9b:e7:35:e3:74:46:12:f3:5d:7c:e7:b1:b6:15:d8:13:0c:2a:18:49:a7:7f:2a:07:3f:43:84:53:8b"
+            ]
+        }
+    }
+]

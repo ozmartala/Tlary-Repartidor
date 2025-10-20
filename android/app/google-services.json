@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "778204230975",
+    "project_id": "tlary-efoo",
+    "storage_bucket": "tlary-efoo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778204230975:web:a230350dbdf6c6505b0f8a",
+        "android_client_info": {
+          "package_name": "com.tlary.tlary"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "778204230975-9dq41c28lfst2vqbe992qb1m2fauca57.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.tlary.tlary",
+            "certificate_hash": "952cfaa7fb6686db5d852bbacb95e44220f56718"
+          }
+        },
+        {
+          "client_id": "778204230975-skmqp6uk235oeaa0ji46anl7pgo35qqp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpDod06m8eoM3mD8MSI54l63axBB59dNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "778204230975-skmqp6uk235oeaa0ji46anl7pgo35qqp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "778204230975-c6r1sh22unmls8nhos2qngj165f7n4kl.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.tlary.tlary"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
